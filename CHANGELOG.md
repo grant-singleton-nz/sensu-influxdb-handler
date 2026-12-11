@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [4.0.3] - 2026-12-11
+### Fixed
+- Fixed `staticcheck` ST1005 error string formatting in `checkArgs`
+
 ## [4.0.2] - 2026-12-11
 ### Changed
 - Updated Go to 1.27.4 and module path to `github.com/grant-singleton-nz/sensu-influxdb-handler`
