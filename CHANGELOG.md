@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [4.0.2] - 2026-12-11
+### Changed
+- Updated Go to 1.27.4 and module path to `github.com/grant-singleton-nz/sensu-influxdb-handler`
+- Upgraded `github.com/sensu/sensu-plugin-sdk` to v0.19.0, `github.com/sensu/core/v2`, `github.com/influxdata/influxdb-client-go/v2`, and transitive dependencies
+- Updated `.goreleaser.yml` to v2 format and GitHub Actions workflows to v7/v9
+- Fixed `armv7` asset filter in `.bonsai.yml` and removed stale `notify-bonsai.yml` staging workflow
+
 ## [4.0.1] - 2025-02-13
 ### Added
 - Support for darwin/arm64 build.

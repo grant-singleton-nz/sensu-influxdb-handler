@@ -9,9 +9,8 @@ import (
 	"time"
 
 	influxdb2 "github.com/influxdata/influxdb-client-go/v2"
+	corev2 "github.com/sensu/core/v2"
 	"github.com/sensu/sensu-plugin-sdk/sensu"
-
-	corev2 "github.com/sensu/sensu-go/api/core/v2"
 )
 
 type errSlice []error
